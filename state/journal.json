@@ -59321,6 +59321,72 @@
       "symbol": "SOL/USD",
       "target_weight": 0.0,
       "ts": "2026-12-05T17:02:30.502513+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.5064322465030866,
+        "trend_z": -2.573682383902471,
+        "vol": 1.025308615732772
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 42740.47,
+      "exit_price": null,
+      "horizon_bars": 8,
+      "id": "BTCUSD-1796511797",
+      "pnl_weight": null,
+      "prob": 0.06963850590787996,
+      "realised_return": null,
+      "resolve_at": "2026-12-07T23:03:17.285491+00:00",
+      "resolved": false,
+      "sigma": 0.02683355287561948,
+      "symbol": "BTC/USD",
+      "target_weight": 0.0,
+      "ts": "2026-12-05T23:03:17.285491+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.5268016054302164,
+        "trend_z": -2.2211048270537552,
+        "vol": 0.9989522134370504
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 1313.4,
+      "exit_price": null,
+      "horizon_bars": 8,
+      "id": "ETHUSD-1796511797",
+      "pnl_weight": null,
+      "prob": 0.10871472981569913,
+      "realised_return": null,
+      "resolve_at": "2026-12-07T23:03:17.285491+00:00",
+      "resolved": false,
+      "sigma": 0.026143774301869867,
+      "symbol": "ETH/USD",
+      "target_weight": 0.0,
+      "ts": "2026-12-05T23:03:17.285491+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.5485068603712672,
+        "trend_z": -2.1960415482410314,
+        "vol": 1.0953542648454213
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 55.94,
+      "exit_price": null,
+      "horizon_bars": 8,
+      "id": "SOLUSD-1796511797",
+      "pnl_weight": null,
+      "prob": 0.16219835508654468,
+      "realised_return": null,
+      "resolve_at": "2026-12-07T23:03:17.285491+00:00",
+      "resolved": false,
+      "sigma": 0.028666731296565516,
+      "symbol": "SOL/USD",
+      "target_weight": 0.0,
+      "ts": "2026-12-05T23:03:17.285491+00:00"
     }
   ]
 }
