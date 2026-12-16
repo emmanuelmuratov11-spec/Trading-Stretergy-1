@@ -7369,6 +7369,116 @@
       "symbol": "NVDA",
       "target_weight": 0.0,
       "ts": "2026-12-15T16:08:27.013881+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.10481463164055682,
+        "trend_z": -0.024009411021893974,
+        "vol": 0.24014776170911786
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 697.4299926757812,
+      "exit_price": null,
+      "horizon_bars": 5,
+      "id": "SPY-1797414926",
+      "pnl_weight": null,
+      "prob": 0.24207600492907727,
+      "realised_return": null,
+      "resolve_at": "2026-12-21T09:55:26.127000+00:00",
+      "resolved": false,
+      "sigma": 0.015127887033122034,
+      "symbol": "SPY",
+      "target_weight": 0.0,
+      "ts": "2026-12-16T09:55:26.127000+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.1683121263086954,
+        "trend_z": -0.037914670833701945,
+        "vol": 0.3586894274960476
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 631.7999877929688,
+      "exit_price": null,
+      "horizon_bars": 5,
+      "id": "QQQ-1797414926",
+      "pnl_weight": null,
+      "prob": 0.30217000143516537,
+      "realised_return": null,
+      "resolve_at": "2026-12-21T09:55:26.127000+00:00",
+      "resolved": false,
+      "sigma": 0.02259531007292084,
+      "symbol": "QQQ",
+      "target_weight": 0.0,
+      "ts": "2026-12-16T09:55:26.127000+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.07215371925207681,
+        "trend_z": 1.09449095258345,
+        "vol": 0.2258177845297354
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 332.6700134277344,
+      "exit_price": null,
+      "horizon_bars": 5,
+      "id": "AAPL-1797414926",
+      "pnl_weight": null,
+      "prob": 0.34092159053971627,
+      "realised_return": null,
+      "resolve_at": "2026-12-21T09:55:26.127000+00:00",
+      "resolved": false,
+      "sigma": 0.01422518332098211,
+      "symbol": "AAPL",
+      "target_weight": 0.0,
+      "ts": "2026-12-16T09:55:26.127000+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.22959695601702002,
+        "trend_z": 0.14372551932364178,
+        "vol": 0.37809536918514375
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 428.19000244140625,
+      "exit_price": null,
+      "horizon_bars": 5,
+      "id": "MSFT-1797414926",
+      "pnl_weight": null,
+      "prob": 0.2504029757330078,
+      "realised_return": null,
+      "resolve_at": "2026-12-21T09:55:26.127000+00:00",
+      "resolved": false,
+      "sigma": 0.023817769493548677,
+      "symbol": "MSFT",
+      "target_weight": 0.0,
+      "ts": "2026-12-16T09:55:26.127000+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.4832803882788981,
+        "trend_z": -0.8649892970762498,
+        "vol": 0.9495112596072027
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 123.62000274658203,
+      "exit_price": null,
+      "horizon_bars": 5,
+      "id": "NVDA-1797414926",
+      "pnl_weight": null,
+      "prob": 0.21633314515254787,
+      "realised_return": null,
+      "resolve_at": "2026-12-21T09:55:26.127000+00:00",
+      "resolved": false,
+      "sigma": 0.059813587142293984,
+      "symbol": "NVDA",
+      "target_weight": 0.0,
+      "ts": "2026-12-16T09:55:26.127000+00:00"
     }
   ]
 }
