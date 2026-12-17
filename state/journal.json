@@ -60839,6 +60839,72 @@
       "symbol": "SOL/USD",
       "target_weight": 0.0,
       "ts": "2026-12-17T07:04:45.090348+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.4757255212895217,
+        "trend_z": -2.1571107555909457,
+        "vol": 0.7255001356368399
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 45353.47,
+      "exit_price": null,
+      "horizon_bars": 8,
+      "id": "BTCUSD-1797516785",
+      "pnl_weight": null,
+      "prob": 0.47244690273995665,
+      "realised_return": null,
+      "resolve_at": "2026-12-19T14:13:05.555116+00:00",
+      "resolved": false,
+      "sigma": 0.018987206341738342,
+      "symbol": "BTC/USD",
+      "target_weight": 0.0,
+      "ts": "2026-12-17T14:13:05.555116+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.47358895928919953,
+        "trend_z": -1.7491777703681675,
+        "vol": 0.7984671584555456
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 1445.63,
+      "exit_price": null,
+      "horizon_bars": 8,
+      "id": "ETHUSD-1797516785",
+      "pnl_weight": null,
+      "prob": 0.6040944982030432,
+      "realised_return": null,
+      "resolve_at": "2026-12-19T14:13:05.555116+00:00",
+      "resolved": false,
+      "sigma": 0.020896840606913172,
+      "symbol": "ETH/USD",
+      "target_weight": 0.0,
+      "ts": "2026-12-17T14:13:05.555116+00:00"
+    },
+    {
+      "context": {
+        "drawdown": -0.5413236481033091,
+        "trend_z": -1.7929308383466596,
+        "vol": 0.7109975564793419
+      },
+      "correct": null,
+      "engine": "trend",
+      "entry_price": 56.83,
+      "exit_price": null,
+      "horizon_bars": 8,
+      "id": "SOLUSD-1797516785",
+      "pnl_weight": null,
+      "prob": 0.5066346527126395,
+      "realised_return": null,
+      "resolve_at": "2026-12-19T14:13:05.555116+00:00",
+      "resolved": false,
+      "sigma": 0.01860765649822371,
+      "symbol": "SOL/USD",
+      "target_weight": 0.0,
+      "ts": "2026-12-17T14:13:05.555116+00:00"
     }
   ]
 }
